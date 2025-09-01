@@ -1,0 +1,11 @@
+.booksList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.addBookForm {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
